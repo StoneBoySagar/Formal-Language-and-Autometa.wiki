@@ -1,0 +1,1 @@
+![Contradiction proof:](https://mathbitsnotebook.com/Algebra1/RatIrratNumbers/proof%20add%20rat%20irrat.gif)
