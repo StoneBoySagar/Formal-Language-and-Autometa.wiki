@@ -5,3 +5,6 @@ Examples:
 * 3+sqrt(5)=3+2.236067977=5.23606067977..... ; Irrational
 * 4+1/3+pi=4.333333333+3.14592653=7.474925986...; Which is Irrational
 
+
+![Proof](https://mathbitsnotebook.com/Algebra1/RatIrratNumbers/proof%20add%20rat%20irrat.gif)
+
